@@ -71,7 +71,7 @@ md5sum -c fichero_md5_descargado.md5
 
 -  Si usamos **Windows**, podemos descargarnos el programa winmd5free. Lo ejecutamos y seguiremos unos sencillos pasos:
     1.  Ejecuta el programa y busca el archivo del cual deseas comprobar su integridad (<i>p.e. *.iso</i>)
-    1.  El programa comprobará el fichero y generará un **resumen** o **hash** resultante 
+    1.  El programa comprobará el fichero y generará un **resumen** o **hash** resultante.
     1.  Abre con un <b>Bloc de Notas</b> el fichero con extensión MD5 que descargaste que contiene el **resumen MD5** del archivo original (<i>p.e. *.iso.md5</i>).<br>
     ![](img/Md5_1.png)
     1.  Comprueba que el resumen generado por el programa a partir del archivo, y el resumen proporcionado por el archivo MD5 son iguales.  Si la firma coincide podemos concluir que está todo correcto, que el archivo descargado está integro.
