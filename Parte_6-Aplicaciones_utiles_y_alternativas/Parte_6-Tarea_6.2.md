@@ -112,7 +112,7 @@ Puedes ver una la lista de <b>Extensiones</b> disponibles para LibreOffice y com
 </ol>
 
 <br>
-A continuación aprenderemos una nueva herramienta para hacer capturas de pantalla, <b>flameshot</b>, más potente y versátil que la habitual. Para ello comenzaremos instalando <b>flameshot</b> desde <b>Vitalinux Play</b> o vía <synaptic>, la que prefieras, tal como aprendimos en el capítulo 5.  El proceso de captura se muestra visualmente en el siguiente GIF animado.
+A continuación conoceremos herramientas avanzadas para hacer capturas de pantalla, <b>flameshot</b> y <b>ksnip</b>, ambas mucho más potentes y versátiles que la habitual herramienta de captura que viene por defecto. Para ello comenzaremos instalando <b>flameshot</b> y <b>ksnip</b> desde <b>Vitalinux Play</b> o vía <synaptic>, la que prefieras, tal como aprendimos en el capítulo 5.  A modo de ejemplo, se muestra visualmente en el siguiente GIF animado el proceso de captura en <b>flameshot</b> (<i>te animamos a que pruebes también el programa <b>ksnip</b>, lo compares con <b>flameshot</b> y nos digas tu valoración, te llevará poco tiempo y nos ayudarás a recomendar este tipo de aplicaciones cuando nos la solicitan desde algún centro educativo</i>).
 
 <ol>
 <li>

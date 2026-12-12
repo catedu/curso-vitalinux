@@ -90,6 +90,22 @@ La congelación se basa en la comparación con un directorio patrón, de tal for
 <center><pre style="border: 1; border-color: brown; background-color: orange; text-align: center;white-space: pre-wrap; color: white; font-weight: bold; font-size: 110%;">Cuando los centros educativos solicitan este servicio de bloqueo de URLs, para los equipos de su centro, nos indican su opción preferida y se lo configuramos en los equipos que ellos decidan de forma automatizada. Algunos centros elaboran su propio listado de URLs personalizado para añadirlo a las URLs que ya vienen bloqueadas por defecto.</pre></center>
 
 <li>    
+<b>Modo Examen o Kiosko</b>: El <a href="https://docs.vitalinux.educa.aragon.es/recursos/ModoExamen.html">Modo Examen</a> convierte el equipo en un entorno controlado y enfocado exclusivamente en una actividad web concreta (como un examen en línea, un cuestionario o un trámite concreto). Al iniciar sesión el usuario gráfico, el sistema abre el navegador directamente en la URL configurada y bloquea el resto del entorno para evitar distracciones, salidas accidentales o el uso de otros recursos del equipo.
+Esta funcionalidad viene instalada de serie en Vitalinux, y a través de este apartado de la tarea conoceremos sus posibilidades.
+</li>
+    <ol>
+    <li>Para probar esta funcionalidad habrá que hacer uso de la herramienta de configuración de este modo (<i>control+espacio</i> y escribes <i>modo kiosko o examen</i>) y crear usuarios de acceso controlado y asociarles la URL o dirección Web correspondiente al sitio Web al cual quedarán confinados. En el siguiente GIF animado se muestra como hacer uso de esta herramienta:
+    <img src="https://docs.vitalinux.educa.aragon.es/imgs/faqs/modo_kiosko/vx-modo-kiosko-examen.gif"></img>
+    </li>
+    <li>Crea dos cuentas de usuario, una llamada <b>examen_cursovx</b> y otra llamada <b>tramites_centro</b>. A la primera cuenta, <b>examen_cursovx</b>, asociale la URL o dirección Web de algún formulario de tipo test al que tengas acceso (<i>si no dispones un formulario puedes hacer uso del siguiente cuestionario a modo de ejemplo: https://www.ugr.es/~jsalinas/Exa1pvir.htm</i>). A la segunda cuenta de usuario, <b>tramites_centro</b>, asóciale la Web de tu centro educativo (<i>si tu centro educativo no dispone de sitio Web pon por ejemplo la Web de CATEDU https://catedu.es/, o la que tu prefieras</i>).
+    </li>
+    <li>Una vez creadas las cuentas anteriores y habiéndoles asociado sus URLs, cierra sesión gráfica (<i>control+espacio</i> y escribes <i>cerrar sesión gráfica</i>), y a través del selector de usuarios del login inicia sesión con las cuentas de usuario y comprueba su correcto funcionamiento, advirtiendo que se quedan restringidos al sitio Web, sin poder hacer nada más, sin poder hacer uso de atajos de teclado, sin poder lanzar otras aplicaciones que haya instaladas en el equipo, sin poder hacer nada más que navegar por la URL configurada.
+    </li>
+    <li>Para salir del <b>Modo Examen o Kiosko</b> será necesario pulsar la combinación de teclas <b>CONTROL+Q</b>.
+    <img src="https://docs.vitalinux.educa.aragon.es/imgs/faqs/modo_kiosko/vx-modo-kiosko-atajos.png"></img>
+    </li>
+    </ol>
+<li>    
 <b>Navegación Web en Modo Incógnito o Privado</b>: Etiqueta migasfree <b>"SRV-NAVEGADORINCOGNITO"</b>
 </li>
     <ol>
