@@ -1,3 +1,9 @@
+curso-vitalinux (1.0-2) unstable; urgency=low
+
+  * Lanzamos nuevamente la CI
+
+ -- Arturo Martín Romero <amartinromero@gmail.com>  Sáb, 12 Dic 2026 21:27:15 +0100 
+
 curso-vitalinux (1.0-1) unstable; urgency=low
 
   * Modificamos las tareas de la Parte 6:
